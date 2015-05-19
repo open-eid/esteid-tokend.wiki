@@ -1,1 +1,2 @@
 - Authentication in Safari with ID-card fails if there is present in keychain specific Apple certificate "com.apple.idms.appleid.prd.[xxx]" . Workaround is to delete such certificate from keychain. See also http://scn.sap.com/thread/3200674 . There is reported bug in Apple bugreport system #13033014 . (IB-2176)
+- Authentication in Safari with ID-card fails in http://sk.ee/tervitus site due problems in server configuration. (IB-3886)
