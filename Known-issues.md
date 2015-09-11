@@ -1,3 +1,4 @@
+- Secure pin entry with pin pad readers is currently not supported.
 - Old ID-cards (v1.0) wont work with Safari/Chrome(ERR_SSL_CLIENT_AUTH_SIGNATURE_FAILED) and TLS1.2 since the maximum challenge length is restricted to 48 bytes on those specific cards. This affects OS X versions v10.9+ (where TLS1.2 supported). Workaround for Chrome is to start your Chrome instance with the flag "--ssl-version-max=tls1.1".
 - Authentication in Safari with ID-card may fail if there is present in keychain specific Apple certificate "com.apple.idms.appleid.prd.[xxx]" and that is chosen instead of id-card certificate. Workaround is to close browser and start authentication again. See also http://scn.sap.com/thread/3200674 . There is reported bug in Apple bugreport system #13033014 . (IB-2176)
 - Authentication in Safari with ID-card fails in http://sk.ee/tervitus site due problems in server configuration. (IB-3886)
